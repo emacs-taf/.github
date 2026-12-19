@@ -17,7 +17,7 @@ All first-party ETAF framework packages, extensions, the official installer, the
 
 ### Issues
 
-- **Core framework, extensions, installer, manual & tooling**: please open issues in **[emacs-taf/emacs-taf/issues](https://github.com/emacs-taf/emacs-taf/issues)** using the structured package selector form.
+- **Core framework, extensions, installer, manual & tooling**: you are welcome to open issues either in **[emacs-taf/etaf/issues](https://github.com/emacs-taf/etaf/issues)** or in **[emacs-taf/emacs-taf/issues](https://github.com/emacs-taf/emacs-taf/issues)** (the monorepo provides a structured package selector form).
 - **Standalone applications & games**: you are welcome to open issues either in the specific application repository (e.g. `emacs-taf/etaf-md`) or in `emacs-taf/emacs-taf`. Maintainers track issues across the whole organization, fix them in the monorepo, and reply with the commit link before closing.
 
 ## Local Checks
