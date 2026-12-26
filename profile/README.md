@@ -10,9 +10,9 @@
 
 **ETAF** (Emacs Text Application Framework) brings a web-style declarative component model, CSS cascade styling, Box/Flex/Grid layout and incremental buffer updates to native Emacs applications and games.
 
-- **Development & PRs**: **[emacs-taf/emacs-taf](https://github.com/emacs-taf/emacs-taf)** — the official monorepo (`core/`, `apps/`, `games/`).
-- **Core Framework (15 packages)**: **[emacs-taf/etaf](https://github.com/emacs-taf/etaf)** — `ecss`, `ekp`, `ebox`, `etaf`, `etaf-ui`, `etaf-posframe`, `etaf-ext`, `etaf-db`, `etaf-gamekit`, `etaf-install`, universal extensions and the bilingual reference manual.
-- **Applications & Games**: Standalone product repositories below (`etaf-md`, `etaf-org`, `etaf-ncm`, `etaf-weread`, `etaf-xiangqi`, `etaf-tanks`, and more), automatically projected from the monorepo.
+- **Development & PRs**: **[emacs-taf/emacs-taf](https://github.com/emacs-taf/emacs-taf)** — the official five-layer monorepo (`core/packages/`, `devtools/`, `manual/`, `apps/`, `games/`).
+- **Core Framework (10 packages)**: **[emacs-taf/etaf](https://github.com/emacs-taf/etaf)** — `ecss`, `ekp`, `ebox`, `etaf` (with built-in animations, SQLite `etaf-db-*` and floating `etaf-posframe-*` panels), `etaf-ui`, `etaf-media`, `etaf-doc`, `etaf-ext` (with built-in highlighter and vector SVG/PDF export), `etaf-gamekit` and `etaf-install`.
+- **Reference Manual, Applications & Games**: **[emacs-taf/etaf-manual](https://github.com/emacs-taf/etaf-manual)** (91-chapter bilingual reference manual) plus standalone product repositories below (`etaf-md`, `etaf-org`, `etaf-translate`, `etaf-ncm`, `etaf-weread`, `etaf-xiangqi`, `etaf-tanks`, and more), automatically projected from the monorepo.
 
 ```elisp
 ;; Quick install in Emacs 29.1+ (no Git or C compiler required):

@@ -6,8 +6,9 @@ Thank you for your interest in contributing to the Emacs TAF ecosystem!
 
 All first-party ETAF framework packages, extensions, the official installer, the reference manual, applications and games are developed together in the **[Emacs TAF Monorepo](https://github.com/emacs-taf/emacs-taf)**:
 
-- `core/packages/` — 15 core framework, extension, installer and reference-manual packages (automatically projected together into **[emacs-taf/etaf](https://github.com/emacs-taf/etaf)**).
-- `apps/` and `games/` — standalone end-user products (each published product automatically projects to its own `https://github.com/emacs-taf/<package>` repository).
+- `core/packages/` — 10 core framework, extension-engine and installer packages (automatically projected together into **[emacs-taf/etaf](https://github.com/emacs-taf/etaf)**).
+- `devtools/` — developer tooling and runtime inspectors (`etaf-devtools`).
+- `manual/`, `apps/` and `games/` — the bilingual reference manual (`etaf-manual`) and standalone end-user applications and games (each published product automatically projects to its own `https://github.com/emacs-taf/<package>` repository).
 
 ### Pull Requests
 
